@@ -1,0 +1,161 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+header,
+.hero-section,
+footer {
+    background-color: #1f2937;
+}
+
+header nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+button {
+    background-color: #3882f6;
+    color: white;
+    padding: 0.5rem 2rem;
+    border: none;
+    border-radius: 4px;
+}
+
+header {
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+header .logo-text {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.hero-section {
+    padding: 8rem 0;
+}
+
+.hero-section .flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75%;
+    margin: auto;
+}
+
+.hero-section .left,
+.hero-section .right {
+    width: 50%;
+}
+
+.hero-section .right {
+    height: 300px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f9faf8;
+}
+
+.hero-section .main-text {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+    margin-bottom: 0.5rem;
+}
+
+.hero-section .secondary-text,
+header .link-text {
+    font-size: 18px;
+    color: #e5e7eb;
+    margin-bottom: 0.5rem;
+}
+
+.info-section {
+    padding: 4rem 0 8rem 0;
+}
+
+.info-section .header-text {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1f2937;
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.info-section .flex {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+
+.info-section .box {
+    width: 150px;
+    height: 150px;
+    border: 4px solid #3882f6;
+    border-radius: 10px;
+    margin: 0 auto 0.5rem;
+}
+
+.quote-section {
+    background-color: #e5e7eb;
+    padding: 8rem 0;
+}
+
+.quote-section div {
+    width: 50%;
+    margin: auto;
+    text-align: justify;
+}
+
+.quote-section .quote-text {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.quote-section .quote-author {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: right;
+}
+
+.cta-section {
+    padding: 8rem 0;
+}
+
+.cta-section .flex {
+    background-color: #3882f6;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 75%;
+    margin: auto;
+    padding: 4rem;
+    border-radius: 10px;
+    color: white;
+}
+.cta-section .header-text {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.cta-section button {
+    border: 2px solid white;
+}
+
+footer {
+    padding: 2rem;
+    text-align: center;
+    color: white;
+}
